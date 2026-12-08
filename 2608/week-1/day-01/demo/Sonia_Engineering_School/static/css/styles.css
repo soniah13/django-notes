@@ -1,0 +1,17 @@
+*{
+    color: rgb(3, 3, 3);
+}
+nav{
+    background-color: bisque;
+}
+ul li a{
+    text-decoration: none;
+    padding: 4px;
+}
+ul li{
+    padding: 4px;
+}
+img{
+    width: 100%;
+    height: 70vh;
+}
