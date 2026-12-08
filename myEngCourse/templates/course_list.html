@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %} My Favourite Courses {% endblock %}
+{% block content %}
+<img src="{% static "Images/SSE_buidling.jpg" %}" alt="This is an image of an engineering school building" >
+<h2>My Favourite courses</h2>
+    <ul>
+      <!-- This is a for tag loop -->
+    {% if courses|length > 0 %} {% for course in courses %}
+
+      <li><b>{{ course.name|upper }}</b></li>
+      <p>{{course.description|lower }}</p>
+
+      {% endfor %}
+      {% else %}
+      
+        <h2><strong>Courses Coming Soon</strong></p>
+    
+
+      {% endif %}
+    </ul>
+ {% endblock %}
